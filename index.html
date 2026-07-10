@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chinthaka</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            font-size: 50px;
+        }
+
+        .main-grid{
+            display: grid;
+            grid-template-rows: 10% 100%;
+            height: 100vh;
+        }
+
+
+        .hedder{
+            background-color: blue;
+            color: aliceblue;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .three-box{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10%;
+
+            margin: 3%;
+            
+        }
+
+        .box{
+            width: 20%;
+            height: 20%;
+        }
+        .footer{
+            background-color: gray;
+            display: flex;
+            color: aliceblue;
+
+            justify-content: center;
+            align-items: center;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="main-grid">
+        <div class="hedder">Hedder</div>
+        <div class="three-box">
+            <div class="box" style="background-color:red"></div>
+            <div class="box" style="background-color:green"></div>
+            <div class="box" style="background-color:yellow"></div>
+        </div>
+        <div class="footer">footer</div>
+    </div>
+
+    
+    
+</body>
+</html>
